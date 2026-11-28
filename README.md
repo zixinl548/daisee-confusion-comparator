@@ -7,6 +7,8 @@ that a new method can be compared against it on equal terms.
 
 Maintainer: Nancy Li (zixinl) · Advisor: Xianming Tan · UNC Chapel Hill
 
+> The same code is also included in [daisee-minirocket](https://github.com/zixinl548/daisee-minirocket) under `scripts/01_end_to_end/`, where it is compared against the LibreFace + MiniRocket pipeline.
+
 ---
 
 ## 1. Headline result
