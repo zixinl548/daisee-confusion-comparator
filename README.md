@@ -66,7 +66,7 @@ module load python/3.12.4
 module load cuda/12.6
 source .venv/bin/activate
 
-pip install tensorflow opencv-python-headless numpy scikit-learn
+pip install -r requirements.txt
 ```
 
 Use `opencv-python-headless`, not `opencv-python`: the cluster has no display
