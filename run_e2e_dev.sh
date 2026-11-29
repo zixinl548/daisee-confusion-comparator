@@ -9,7 +9,7 @@
 #SBATCH --mem=32G
 #SBATCH --cpus-per-task=4
 
-cd /work/users/z/i/zixinl/Emotion
+cd "${PROJECT_ROOT:-.}"
 module load python/3.12.4
 module load cuda/12.6
 source .venv/bin/activate

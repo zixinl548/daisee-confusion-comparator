@@ -66,7 +66,7 @@ from sklearn.metrics import (accuracy_score, balanced_accuracy_score,
 tf.random.set_seed(ARGS.seed)
 
 # ----------------------------------------------------------------------
-ROOT     = Path("/work/users/z/i/zixinl/Emotion")
+ROOT     = Path(os.environ.get("PROJECT_ROOT", "."))
 TDIR     = ROOT / "tensors_u8"
 SEQ_LEN  = 8
 IMG_SIZE = 224

@@ -10,7 +10,7 @@
 # No GPU needed — this is video decoding, which is CPU work.
 # Running it on the general partition keeps your GPU allocation free.
 
-cd /work/users/z/i/zixinl/Emotion
+cd "${PROJECT_ROOT:-.}"
 module load python/3.12.4
 source .venv/bin/activate
 

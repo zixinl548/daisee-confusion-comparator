@@ -58,7 +58,8 @@ ImageNet normalisation internally, so [0, 255] is the correct input range.
 
 ## 3. Environment
 
-Tested on UNC Longleaf.
+Tested on UNC Longleaf. Set `PROJECT_ROOT` to the `Emotion/` folder described in section 4
+(or run from inside it).
 
 ```bash
 module load python/3.12.4

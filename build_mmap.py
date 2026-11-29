@@ -49,7 +49,7 @@ except ImportError:
 # ----------------------------------------------------------------------
 # CONFIG — check these against your actual layout before running
 # ----------------------------------------------------------------------
-ROOT      = Path("/work/users/z/i/zixinl/Emotion")
+ROOT      = Path(os.environ.get("PROJECT_ROOT", "."))
 VIDEO_DIR = ROOT / "DataSet"      # expects DataSet/Train, /Validation, /Test
 LABEL_DIR = ROOT / "Labels"       # expects TrainLabels.csv etc.
 OUT_DIR   = ROOT / "tensors_u8"
